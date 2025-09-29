@@ -1,0 +1,6 @@
+model_path: "C:/Users/Siri Bandi/OneDrive/Desktop/ObjectDetectionTracking/models/yolov5s.pt"
+yolov5_repo_path: "C:/Users/Siri Bandi/OneDrive/Desktop/ObjectDetectionTracking/yolov5"
+video_source: 0
+save_output: True
+output_video_path: "C:/Users/Siri Bandi/OneDrive/Desktop/ObjectDetectionTracking/output/videos/output_video.mp4"
+show_video: True
